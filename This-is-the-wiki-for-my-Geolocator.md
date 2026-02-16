@@ -1,1 +1,1 @@
-Welcome to the IpGeolocatorPublic wiki!
+Welcome to the IpGeolocatorPublic wiki! This wiki will help you out with how to use my application and what it is used for. The current version includes finding the ip adress of website urls and geolocating ips.
